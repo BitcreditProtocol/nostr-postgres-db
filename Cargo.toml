@@ -14,7 +14,7 @@ tracing = { version = "0.1", default-features = false }
 tokio-postgres = { version = "0.7", features = [
   "with-serde_json-1",
 ] }
-deadpool-postgres = "0.14"
+deadpool-postgres = "0.15"
 
 [dev-dependencies]
 # `Keys::generate` needs an OS random source
