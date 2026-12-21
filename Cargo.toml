@@ -9,7 +9,7 @@ license = "MIT"
 [dependencies]
 nostr = { version = "0.45", features = ["std"] }
 nostr-database = "0.45"
-flatbuffers = "25.12"
+flatbuffers = "26.12"
 tracing = { version = "0.1", default-features = false }
 tokio-postgres = { version = "0.7", features = [
   "with-serde_json-1",
